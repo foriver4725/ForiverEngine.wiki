@@ -1,1 +1,1 @@
-Welcome to the ForiverEngine wiki!
+- ### [[アイディアボード]]
